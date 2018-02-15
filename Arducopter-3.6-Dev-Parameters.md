@@ -25,3 +25,20 @@ The "baud rate" of CANbus, which is a serial bus.
 
 ### CAN_P1_DEBUG=1 
 Sets basic debug messages on the bus.
+
+# Fence
+
+### FENCE_ENABLE=Enabled
+
+### FENCE_ACTION=RTL or Land
+
+### FENCE_TYPE=Altitude and Circle
+
+### FENCE_ALTITUDE_MAX=100 meters
+Fence maximum altitude.
+
+### FENCE_MARGIN=2 meters
+
+### FENCE_RADIUS=50 meters
+Smaller radius for testing. 300 meters for flights, which is equivalent to telemetry radio distance.
+
